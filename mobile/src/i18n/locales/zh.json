@@ -2457,8 +2457,7 @@
       "sessionLimit": "这台电脑上正在听写的设备过多。请等其中一台结束后再试",
       "sessionLost": "听写与电脑的连接已断开。请重试",
       "updateFailed": "更新听写设置失败",
-      "connectionTooSlow": "当前连接过慢，无法使用语音听写。请在网络改善后重试。",
-      "openAiCompatibleLabel": "OpenAI 兼容"
+      "connectionTooSlow": "当前连接过慢，无法使用语音听写。请在网络改善后重试。"
     },
     "controls": {
       "start": "听写",
@@ -6459,8 +6458,7 @@
       "newWorkspaceDidNotStart": "新工作区及其智能体未在 {{seconds}} 秒内启动。",
       "chatDidNotTakeRun": "智能体的聊天未在 {{seconds}} 秒内接收此运行。",
       "terminalDidNotStart": "智能体的终端未在 {{seconds}} 秒内启动。",
-      "runCancelled": "在 Orca 确认其完成之前已取消。",
-      "sessionBusy": "会话正忙"
+      "runCancelled": "在 Orca 确认其完成之前已取消。"
     },
     "botTarget": {
       "fieldLabel": "Bot 或项目",
