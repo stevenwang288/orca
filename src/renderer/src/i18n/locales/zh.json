@@ -1063,7 +1063,13 @@
         "title": "命令行",
         "otherTerminals": "在其他终端中使用 {{command}}",
         "skillTitle": "供智能体使用的 Orca 技能",
-        "description": "Orca 自带的终端已内置该命令"
+        "description": "Orca 自带的终端已内置该命令",
+        "windowsUserPathRegistry": {
+          "windowsOnly": "Windows 用户 PATH 注册表仅在 Windows 上可用。",
+          "readKeyFailed": "Orca 无法读取 Windows 用户 PATH 注册表项。",
+          "unsupportedFormat": "Windows 用户 PATH 注册表值的格式不受支持。",
+          "readValueFailed": "Orca 无法读取 Windows 用户 PATH 注册表值。"
+        }
       },
       "previewTabs": {
         "title": "预览标签页",
@@ -2145,7 +2151,8 @@
       "upgradeUnavailable": "此分组没有可升级的本地仓库。",
       "upgradeBannerTitle": "升级为多仓库项目",
       "upgradeBannerDescription": "将此文件夹分组转换为单个多仓库项目，享受协同工作树和统一的源代码管理。你的自定义钩子和工作区都会保留。",
-      "upgradeButton": "升级为多仓库项目"
+      "upgradeButton": "升级为多仓库项目",
+      "upgradedToMultiRepoSessionRekeyWarning": "已将“{{name}}”升级为多仓库项目，但现有对话暂时无法重新关联。请重启 Orca 以完成关联。"
     },
     "experimental": {
       "bunAotRuntime": {
@@ -2597,7 +2604,10 @@
           "removeProjectHostUnreachable": "无法连接其服务器。现在从此桌面移除，Orca 会在服务器重新连接后将其从服务器移除",
           "removeProjectLocallyNow": "现在从此桌面移除",
           "removeProjectHostDisconnected": "其服务器已断开连接。现在从此桌面移除，重新连接后 Orca 会将其从服务器移除",
-          "moveProjectFailed": "无法移动项目"
+          "moveProjectFailed": "无法移动项目",
+          "wslMappedDriveBoundaryTitle": "{{name}} 是 {{distro}} 自身的文件，通过盘符打开",
+          "wslMappedDriveBoundaryDescription": "{{drive}} 通过网络共享映射到 {{distro}}。本项目的 Git 在 {{gitDistro}} 中通过 /mnt/{{letter}} 运行，速度很慢，且该盘符未挂载时会失败。",
+          "wslMappedDriveBoundaryNoHost": "请改从 \\\\wsl.localhost\\{{distro}} 添加，让 Git 跑在它自己的路径上。"
         },
         "settings": {
           "e12dab333b": "切换服务器失败"
@@ -3133,7 +3143,9 @@
         "chatOpenHideDetails": "隐藏详情"
       },
       "ephemeralVmWorktreeCreation": {
-        "sparseCheckoutUnsupported": "Provisioned-root 配方不支持稀疏检出"
+        "sparseCheckoutUnsupported": "Provisioned-root 配方不支持稀疏检出",
+        "hostLocalProjectUnsupported": "临时虚拟机需要一个带网络 Git 远程仓库（例如 GitHub）的项目。请为该仓库添加远程仓库，等 Orca 重新检查后再试，这可能需要几分钟。",
+        "remoteIdentityPending": "Orca 仍在检查此仓库的 Git 远程仓库。请稍后再试。"
       },
       "worktreeJumpNavigation": {
         "filteredNotice": "此工作树已被侧边栏筛选条件隐藏，工作区已打开，但不会显示在“空间”中"
@@ -15457,7 +15469,8 @@
         },
         "PluginSettingsSection": {
           "reset": "重置",
-          "title": "设置"
+          "title": "设置",
+          "resetSetting": "将 {{title}} 重置为默认值"
         },
         "FontAutocomplete": {
           "installedFontsUnavailable": "无法列出已安装的字体，输入任意已安装字体的名称即可使用"
@@ -24690,7 +24703,8 @@
             "whisperTurbo": "语言最多（约 100 种），没有 GPU 时较慢",
             "senseVoice": "速度快，适用于中文、日语和韩语",
             "nemotron": "{{languages}} 种语言，包括阿拉伯语、印地语和日语"
-          }
+          },
+          "openAiCompatibleLabel": "OpenAI 兼容"
         },
         "vocabulary": {
           "title": "词汇",
@@ -25543,7 +25557,7 @@
       "useDaemonActions": {
         "restartFailed": "无法重新启动终端服务",
         "killAllSessionsDescription": "结束所有终端会话及其智能体，包括没有打开标签页的会话。未保存的工作将会丢失",
-        "someSessionsUnchecked": "Some sessions couldn’t be checked."
+        "someSessionsUnchecked": "部分会话无法检查。"
       }
     },
     "ui": {
@@ -29722,7 +29736,8 @@
       "newWorkspaceDidNotStart": "新工作区及其智能体未在 {{seconds}} 秒内启动。",
       "chatDidNotTakeRun": "智能体的聊天未在 {{seconds}} 秒内接收此运行。",
       "terminalDidNotStart": "智能体的终端未在 {{seconds}} 秒内启动。",
-      "runCancelled": "在 Orca 确认其完成之前已取消。"
+      "runCancelled": "在 Orca 确认其完成之前已取消。",
+      "sessionBusy": "会话正忙"
     },
     "extraAgentArgs": {
       "errors": {
@@ -34808,5 +34823,20 @@
       "updateFromHostComputer": "请在运行此 WSL 主机的电脑上通过 Orca 更新它。",
       "machineCantReach": "{{machine}} 目前无法访问此 WSL 主机。如果它已停止，请在 {{machine}} 的 Orca 中启动它，然后重试。"
     }
+  },
+  "wslRuntimeRetired": {
+    "hint": "要在 WSL 中运行智能体，请改为在其 WSL 主机上添加该项目。",
+    "addedTitle": "{{name}} 在 Windows 上运行",
+    "pinnedBody": "Orca 不再在 WSL 中运行存放在 Windows 磁盘上的项目，因此本项目的 Git、终端和智能体都在 Windows 上运行。如果也要在 {{distro}} 中运行智能体，请把该文件夹同时添加到 {{distro}}。",
+    "leaveProject": "无法再次选择 WSL；你可以改为在其 WSL 主机上添加该项目。",
+    "leaveDefault": "无法再次选择 WSL；你可以改为在各项目的 WSL 主机上添加它们。使用默认设置的项目也会离开 WSL。"
+  },
+  "installedBundleReplaced": {
+    "detailWithVersions": "已安装版本 {{installedVersion}}，但此窗口仍在运行 {{runningVersion}}。在 Orca 重启之前，部分面板和文件可能无法打开。",
+    "detail": "已安装的文件与此窗口正在运行的版本不再匹配。在 Orca 重启之前，部分面板和文件可能无法打开。",
+    "restart": "重启 Orca",
+    "later": "稍后",
+    "title": "Orca 已在磁盘上更新",
+    "message": "Orca 在运行期间已在本机更新。"
   }
 }
