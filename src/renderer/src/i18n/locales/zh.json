@@ -14785,7 +14785,7 @@
         "RuntimeRepairDialog": {
           "title": "Re-pair {{name}}",
           "submit": "Re-pair",
-          "success": "Re-paired with {{name}}",
+          "success": "已重新配对：{{name}}",
           "failed": "Re-pair failed",
           "descriptionShareComputer": "{{name}} 不再接受此电脑，请在 {{name}} 上打开 设置 → 远程 Orca 服务器 → 共享此电脑，为另一个 Orca 创建链接，然后粘贴到这里"
         },
